@@ -2,7 +2,7 @@
 
 Security engineering student building detection, application-security and vulnerability-management tools, and testing whether they work.
 
-- **Education:** George Mason University, B.S. Information Technology with a cybersecurity minor (expected May 2028); A.S. Information Technology, Northern Virginia Community College (May 2026).
+- **Education:** George Mason University, B.S. Information Technology with a cybersecurity minor (expected May 2028).
 - **Experience:** Summer 2026 intern on the DHS/CBP Vulnerability Assessment Team (HS-POWER program).
 - **Looking for:** a Summer 2027 security engineering internship (detection engineering, application security, vulnerability management).
 
