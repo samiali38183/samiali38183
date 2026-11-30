@@ -14,8 +14,8 @@ I tested whether a separate permission check could keep a local email assistant 
 
 ### More work
 
-- [Tripline](https://github.com/samiali38183/tripline) tests detection rules in CI using recorded logs. In [one Linux recording](https://samiali38183.github.io/projects/tripline/#recorded-comparison), the original rule missed both expected events; my replacement matched both.
-- [Sinkline](https://github.com/samiali38183/sinkline) traces user input through Python web apps without running them. The [held-out results](https://samiali38183.github.io/projects/sinkline/#held-out-result) show what it missed as well as what it found: 88 of 219 bugs of the kind it targets, at 0.77 precision.
+- [Tripline](https://github.com/samiali38183/tripline) tests Sigma detection rules in CI against recorded logs. In [one Linux recording](https://samiali38183.github.io/projects/tripline/#recorded-comparison), the stock SigmaHQ setuid rule missed both attack events and my replacement matched both.
+- [Sinkline](https://github.com/samiali38183/sinkline) traces user input through Python web apps without running them. On a [held-out test](https://samiali38183.github.io/projects/sinkline/#held-out-result) it found 88 of 219 bugs of the kind it targets, at 0.77 precision, and missed the other 131.
 - [KEVGate](https://github.com/samiali38183/kevgate) ranks scan findings by known exploitation, asset importance, and other risk signals. [See how asset importance changes a fictional patch queue](https://samiali38183.github.io/projects/kevgate/#patch-decision), then compare it with a saved scan.
 - [Call Kettle](https://github.com/samiali38183/call-kettle) is a public snapshot of a phone receptionist backend I built. [Compare two booking decisions](https://samiali38183.github.io/projects/call-kettle/#flow-h) to see what the server permits. This is a scripted evaluation, not production traffic.
 
