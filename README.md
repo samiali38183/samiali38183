@@ -14,10 +14,10 @@ I tested whether a separate permission check could keep a local email assistant 
 
 ### More work
 
-- [tripline](https://github.com/samiali38183/tripline) tests Sigma detection rules in CI against recorded telemetry. Start with the [replay report](https://samiali38183.github.io/tripline/) for the setuid case: the original rule missed both relevant events, and my replacement matched both. It matched none of the 488 applicable events in a separate benign recording.
-- [sinkline](https://github.com/samiali38183/sinkline) traces untrusted input through Python web apps. Open the [sample report](https://samiali38183.github.io/sinkline/) to see a trace, then read the [held-out benchmark](https://github.com/samiali38183/sinkline#external-benchmark-independent). It found 88 of 219 taint-class bugs at 0.77 precision.
-- [kevgate](https://github.com/samiali38183/kevgate) ranks vulnerability findings using CISA KEV, EPSS, CVSS, and asset criticality. The [real-data run](https://github.com/samiali38183/kevgate#real-data-run) shows how those inputs affect the order on a scan of four public images.
-- [Call Kettle](https://github.com/samiali38183/call-kettle) is a public snapshot of a phone receptionist backend I built. Start with the [security evaluation](https://github.com/samiali38183/call-kettle#security-evaluation) to see how the server decides which actions the model can take. The evaluation uses a scripted model and synthetic data, not production calls.
+- [Tripline](https://github.com/samiali38183/tripline) tests detection rules in CI using recorded logs. In [one Linux recording](https://samiali38183.github.io/projects/tripline/#recorded-comparison), the original rule missed both expected events; my replacement matched both.
+- [Sinkline](https://github.com/samiali38183/sinkline) traces user input through Python web apps without running them. The [held-out results](https://samiali38183.github.io/projects/sinkline/#held-out-result) show what it missed as well as what it found: 88 of 219 bugs of the kind it targets, at 0.77 precision.
+- [KEVGate](https://github.com/samiali38183/kevgate) ranks scan findings by known exploitation, asset importance, and other risk signals. [See how asset importance changes a fictional patch queue](https://samiali38183.github.io/projects/kevgate/#patch-decision), then compare it with a saved scan.
+- [Call Kettle](https://github.com/samiali38183/call-kettle) is a public snapshot of a phone receptionist backend I built. [Compare two booking decisions](https://samiali38183.github.io/projects/call-kettle/#flow-h) to see what the server permits. This is a scripted evaluation, not production traffic.
 
 I wrote up how I assign and review work from coding agents in [Agent Engineering Lab](https://github.com/samiali38183/agent-engineering-lab). [Browse all public repositories](https://github.com/samiali38183?tab=repositories).
 
