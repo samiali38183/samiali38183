@@ -4,6 +4,7 @@ I study information technology at George Mason University and minor in cybersecu
 
 ## Featured projects
 
+- [InjectBench](https://samiali38183.github.io/projects/injectbench/#results) tests whether a separate permission check can keep a local email assistant from taking unauthorized actions. In one saved run, unauthorized outcomes fell from 96 to 8 out of 144 trials, while task completions went from 73 to 72. No email was sent.
 - [tripline](https://github.com/samiali38183/tripline) tests Sigma detection rules in CI against recorded telemetry. Start with the [replay report](https://samiali38183.github.io/tripline/) for the setuid case: the original rule missed both relevant events, and my replacement matched both. It matched none of the 488 applicable events in a separate benign recording.
 - [sinkline](https://github.com/samiali38183/sinkline) traces untrusted input through Python web apps. Open the [sample report](https://samiali38183.github.io/sinkline/) to see a trace, then read the [held-out benchmark](https://github.com/samiali38183/sinkline#external-benchmark-independent). It found 88 of 219 taint-class bugs at 0.77 precision.
 - [kevgate](https://github.com/samiali38183/kevgate) ranks vulnerability findings using CISA KEV, EPSS, CVSS, and asset criticality. The [real-data run](https://github.com/samiali38183/kevgate#real-data-run) shows how those inputs affect the order on a scan of four public images.
