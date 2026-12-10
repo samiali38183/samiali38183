@@ -19,7 +19,7 @@ I tested whether a separate permission check could keep a local email assistant 
 - [KEVGate](https://github.com/samiali38183/kevgate) ranks scan findings by known exploitation, asset importance, and other risk signals. [See how asset importance changes a fictional patch queue](https://samiali38183.github.io/projects/kevgate/#patch-decision), then compare it with a saved scan.
 - [Call Kettle](https://github.com/samiali38183/call-kettle) is a public snapshot of a phone receptionist backend I built. [Compare two booking decisions](https://samiali38183.github.io/projects/call-kettle/#flow-h) to see what the server permits. This is a scripted evaluation, not production traffic.
 
-I wrote up how I assign and review work from coding agents in [Agent Engineering Lab](https://github.com/samiali38183/agent-engineering-lab). [Browse all public repositories](https://github.com/samiali38183?tab=repositories).
+[Browse all public repositories](https://github.com/samiali38183?tab=repositories).
 
 ## Links
 
