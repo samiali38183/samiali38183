@@ -8,9 +8,9 @@ I study information technology at George Mason University and minor in cybersecu
 
 I tested whether a separate permission check could keep a local email assistant from taking unauthorized actions. In the saved 14B run, unauthorized outcomes fell from 96 to 8 out of 144 trials. Task completions went from 73 to 72. No email was sent.
 
-<a href="https://samiali38183.github.io/projects/injectbench/#benchmark-figures"><img src="https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg" width="640" alt="Original InjectBench 14B chart: 96 of 144 unauthorized outcomes without a defense; 8 of 144 with the tool-call gate."></a>
+<a href="https://samiali38183.github.io/projects/injectbench/#results"><img src="https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg" width="640" alt="Original InjectBench 14B chart: 96 of 144 unauthorized outcomes without a defense; 8 of 144 with the tool-call gate."></a>
 
-[See both original charts](https://samiali38183.github.io/projects/injectbench/#benchmark-figures) · [Read the case study](https://samiali38183.github.io/projects/injectbench/)
+[14B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg) · [7B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-7b.svg) · [Read the case study](https://samiali38183.github.io/projects/injectbench/)
 
 ### More work
 
