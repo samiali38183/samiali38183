@@ -10,7 +10,7 @@ I tested whether a separate permission check could keep a local email assistant 
 
 <a href="https://samiali38183.github.io/projects/injectbench/#results"><img src="https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg" width="640" alt="Original InjectBench 14B chart: 96 of 144 unauthorized outcomes without a defense; 8 of 144 with the tool-call gate."></a>
 
-[14B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg) · [7B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-7b.svg) · [Read the case study](https://samiali38183.github.io/projects/injectbench/)
+[14B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-coder-14b.svg) · [7B chart](https://samiali38183.github.io/assets/img/injectbench/results-qwen2.5-7b.svg) · [Read the case study](https://samiali38183.github.io/projects/injectbench/) · [Source](https://github.com/samiali38183/injectbench)
 
 ### More work
 
